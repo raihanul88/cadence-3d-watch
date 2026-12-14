@@ -1,0 +1,7 @@
+{
+  "name": "cadence",
+  "private": true,
+  "scripts": {
+    "dev": "npx --yes serve ."
+  }
+}
